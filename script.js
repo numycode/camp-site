@@ -1,4 +1,4 @@
-function badbeach(elementId) {
+function badbeach() {
     const badbeachtext = "BAD BEACH! BEACH BAD! BAD BEACH! BEACH BAD! BAD BAD BAD! <br>BAD BEACH! BEACH BAD! BAD BEACH! BEACH BAD! BAD BAD BAD!"
     document.getElementById("about1").innerHTML = badbeachtext;
     document.getElementById("about2").innerHTML = badbeachtext;
