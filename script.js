@@ -5,6 +5,7 @@ function badbeach() {
     document.getElementById("title").innerHTML = "About <em>the <b>BAD BAD BAD</b> Beach</em>";
     document.getElementById("hi").style.color = "red";
     document.getElementById("hi").style.background = "#2B0000";
+    document.getElementById("hi2").style.background = "#2B0000";
     document.getElementById("badbeachbutton").style.display = "none";
     document.getElementById("footer").style.display = "none";
     setTimeout(() => {
